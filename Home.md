@@ -29,7 +29,7 @@ WIP.
 
 > Towns
 
-> Regions
+> [Regions](https://github.com/Multitallented/Civs/wiki/Regions)
 
 > Classes
 
