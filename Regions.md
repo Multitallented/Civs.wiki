@@ -17,3 +17,4 @@
 * housing
 * tnt_cannon
 * villager
+* cant_override
