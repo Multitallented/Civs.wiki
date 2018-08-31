@@ -1,2 +1,16 @@
 ## Effects
 * power_shield
+* indestructible
+* block_break
+* block_build
+* block_fire
+* block_liquid
+* block_explosion
+* block_tnt
+* block_ghast
+* block_creeper
+* door_use
+* chest_use
+* button_use
+* block_use
+* deny_mob_spawn
