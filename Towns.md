@@ -14,3 +14,4 @@
 * button_use
 * block_use
 * deny_mob_spawn
+* control_override
