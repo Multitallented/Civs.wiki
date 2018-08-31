@@ -3,7 +3,6 @@
 * arrow_turret:damage.speed.spread
 * block_break
 * block_build
-* power_shield
 * block_fire
 * block_liquid
 * block_explosion
