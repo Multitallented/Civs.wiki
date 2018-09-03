@@ -14,9 +14,9 @@
 * button_use
 * block_use
 * deny_mob_spawn
-* housing
+* housing:amount = increases the cap on how many players can join your town
 * tnt_cannon
 * villager
-* cant_override
+* cant_override = Prevents town owners from overriding region ownership
 * public_graveyard
 * graveyard
