@@ -1,5 +1,5 @@
 ## Effects
-* indestructible
+* indestructible = can't be destroyed by region owner or members through the menu or block break
 * arrow_turret:damage.speed.spread
 * block_break
 * block_build
@@ -19,4 +19,4 @@
 * villager
 * cant_override = Prevents town owners from overriding region ownership
 * public_graveyard
-* graveyard
+* graveyard = graveyard for town members only
