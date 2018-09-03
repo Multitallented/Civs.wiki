@@ -18,3 +18,5 @@
 * tnt_cannon
 * villager
 * cant_override
+* public_graveyard
+* graveyard
