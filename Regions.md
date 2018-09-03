@@ -20,3 +20,4 @@
 * cant_override = Prevents town owners from overriding region ownership
 * public_graveyard
 * graveyard = graveyard for town members only
+* jail
