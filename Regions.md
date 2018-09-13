@@ -22,3 +22,5 @@
 * graveyard = graveyard for town members only
 * jail
 * port
+* deny_damage
+* deny_pvp
