@@ -15,3 +15,5 @@
 * block_use
 * deny_mob_spawn
 * control_override
+* deny_damage
+* deny_pvp
