@@ -24,3 +24,4 @@
 * port
 * deny_damage
 * deny_pvp
+* conveyor:BLOCK_NAME = allows a minecart rail to transfer that item from that region
