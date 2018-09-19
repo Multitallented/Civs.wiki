@@ -27,5 +27,5 @@
 * conveyor:BLOCK_NAME = allows a minecart rail to transfer that item from that region
 * raid_port
 * charging_raid_port
-* drain_power
+* drain_power:period.damage
 * charging_drain_power
