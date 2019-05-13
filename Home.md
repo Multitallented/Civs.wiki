@@ -27,7 +27,7 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 
 * [x] **Nine Realms of Asgard**
   - **Owner:** The Fallen 47
-  - **IP Address:** N/A
+  - **IP Address:** Mc.nine-realms.pro
   - **Version:** 1.13.2
   - **Setup:** Nordic
   - **Discord Link:** [Asgard](https://discord.gg/kH7GjEv)
