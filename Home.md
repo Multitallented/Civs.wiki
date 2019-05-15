@@ -6,10 +6,10 @@ Civs is an advanced and powerful Town Management / RPG System plugin. Allowing s
 Civs is the re-written version of the classic plugins: HeroStronghold and Townships. Now supporting the newest version of Spigot (1.13.2). The possibilities with the extensive configuration system of Civs are endless, make your own buildings, classes and towns using the simple YAML files.
 
 ### Supported Servers Versions:
-* [x] Latest release supports: Spigot 1.13.2
+* [x] Latest release supports: Spigot 1.13.2 / 1.14.1
 
 ### Dependencies:
-* [x] [Spigot 1.13.2](https://www.spigotmc.org/) (Hard dependency)
+* [x] [Spigot 1.13.2 / 1.14.1](https://www.spigotmc.org/) (Hard dependency)
 * [x] [Vault](https://www.spigotmc.org/resources/vault.34315/) (Hard dependency)
 * [x] [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (Optional)
 
@@ -18,10 +18,14 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 * Louis - Docs and Test Server. (Discord: L. B. Clockworker#3819)
 
 ### Servers:
+| Server Name               | Owner       | Version | IP Address         |
+| ------------------------- |:-----------:|:-------:|-------------------:|
+| **Proxis Network**        | Clockworker | 1.14.1  | mc.proxis.us       |
+| **Nine Realms of Asgard** | The Fallen  | 1.13.2  | mc.nine-realms.pro |
 * [x] **Proxis Network**
   - **Owner:** Clockworker
   - **IP Address:** mc.proxis.us 
-  - **Version:** 1.13.2
+  - **Version:** 1.14.1
   - **Setup:** Industrial Revolution
   - **Discord Link:** [Roses](https://discord.gg/5qx6Thb)
 
