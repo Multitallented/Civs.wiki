@@ -19,19 +19,6 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 
 ### Servers:
 | Server Name               | Owner       | Version | IP Address          | Discord Link |
-| ------------------------- |:-----------:|:-------:|:-------------------:|-------------:|
+| ------------------------- |:-----------:|:-------:|:-------------------:|:-------------:|
 | **Proxis Network**        | Clockworker | 1.14.1  | mc.proxis.us        | [Roses](https://discord.gg/5qx6Thb)  |
 | **Nine Realms of Asgard** | The Fallen  | 1.13.2  | mc.nine-realms.pro  | [Asgard](https://discord.gg/kH7GjEv) |
-* [x] **Proxis Network**
-  - **Owner:** Clockworker
-  - **IP Address:** mc.proxis.us 
-  - **Version:** 1.14.1
-  - **Setup:** Industrial Revolution
-  - **Discord Link:** [Roses](https://discord.gg/5qx6Thb)
-
-* [x] **Nine Realms of Asgard**
-  - **Owner:** The Fallen 47
-  - **IP Address:** Mc.nine-realms.pro
-  - **Version:** 1.13.2
-  - **Setup:** Nordic
-  - **Discord Link:** [Asgard](https://discord.gg/kH7GjEv)
