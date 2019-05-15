@@ -6,12 +6,7 @@ List of public functions I promise not to change:
 * town.getLocation();
 * town.getPower();
 * town.getMaxPower();
-* HashMap<UUID, String> people = town.getPeople(); // map of player UUIDs mapped to their role in the town.
-
-Roles types are as follows: 
-* "ally" - Member of an allied town. Not an actual member.
-* "member" - Normal member. No management permissions.
-* "owner"
+* HashMap<UUID, String> people = town.getPeople(); // map of player UUIDs mapped to their role in the town. People with the role of "ally" are not members of the town. They are members of allied towns.
 
 ## TownType
 * TownType townType = (TownType) ItemManager.getInstance().getItemType(town.getType());
