@@ -24,3 +24,8 @@ List of public functions I promise not to change:
 * region.getRadiusZP(); // positive Z width
 * region.getRadiusZN(); // negative Z width
 * region.hasUpkeepItems(ignoreReagents); // returns whether the region has at least one upkeep. boolean param to ignore reagents and just look at inputs
+
+## RegionType
+* RegionType regionType = (RegionType) ItemManager.getInstance().getItemType(region.getType());
+* String regionTypeName = regionType.getRebuild(); // region type name of the child region
+* boolean mustRebuild = regionType.getRebuildRequired(); // boolean of whether or not the region needs to be upgraded or can be built as a standalone
