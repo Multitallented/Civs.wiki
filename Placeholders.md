@@ -6,7 +6,7 @@ Civs has a Placeholder function when PlaceholderAPI is loaded on the server, all
 ***
 
 | Placeholder              | Function                          | Status  |
-| ------------------------ |:---------------------------------:| -------:|
+| ------------------------ |:---------------------------------:|:-------:|
 | %civs_townname%          | Displays player Town.             | Working |
 | %civs_karma%             | Displays player Karma.            | Working |
 | %civs_kills%             | Displays player Kills.            | Working |
@@ -16,3 +16,4 @@ Civs has a Placeholder function when PlaceholderAPI is loaded on the server, all
 | %civs_points%            | Number of player points.          | Working |
 | %civs_highestbounty%     | Highest bounty value.             | Working |
 | %civs_mana%              | Player's current mana.            | Working |
+| %civs_nation%            | Shows player biggest Alliance     | Testing |
