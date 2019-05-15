@@ -1,5 +1,6 @@
 List of public functions I promise not to change:
 
+## Town
 * Town town = TownManager.getInstance().getTown("TownName");
 * town.getName();
 * town.getLocation();
@@ -12,10 +13,12 @@ Roles types are as follows:
 * "member" - Normal member. No management permissions.
 * "owner"
 
+## TownType
 * TownType townType = (TownType) ItemManager.getInstance().getItemType(town.getType());
 * townType.getBuildRadius();
 * townType.getBuildRadiusY();
 
+## Region
 * Region region = RegionManager.getInstance().getRegionAt(location);
 * Set<Region> regions = RegionManager.getInstance().getContainingRegions(location, 50); // get all regions within 100x100x100 square of that location
 * region.getLocation(); // location of the center block of the region
