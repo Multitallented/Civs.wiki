@@ -10,8 +10,8 @@ List of public functions I promise not to change:
 
 ## TownType
 * TownType townType = (TownType) ItemManager.getInstance().getItemType(town.getType());
-* townType.getBuildRadius();
-* townType.getBuildRadiusY();
+* townType.getBuildRadius(); // returns half of the width/length not counting the center block. ie: 50 = 101x101 size town, 40 = 81x81
+* townType.getBuildRadiusY(); // returns the height not counting the center block
 
 ## Region
 * Region region = RegionManager.getInstance().getRegionAt(location);
