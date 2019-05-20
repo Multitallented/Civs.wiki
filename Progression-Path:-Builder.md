@@ -1,4 +1,4 @@
-The following is a recommended order of buildings for players that seek to build the biggest and strongest town possible.
+The following is a recommended builder order for players that seek to build the biggest and strongest town possible.
 
 1. Build a shelter. Farm wheat, sugar cane, potatoes, carrots, and flowers if you can.
 2. Build a ranch once you have 96 wheat. The beef will be your first source of income.
