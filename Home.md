@@ -20,5 +20,5 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 ### Servers:
 | Server Name               | Owner       | Version | IP Address          | Discord Link |
 | ------------------------- |:-----------:|:-------:|:-------------------:|:-------------:|
-| **Proxis Network**        | Clockworker | 1.14.1  | mc.proxis.us        | [Roses](https://discord.gg/5qx6Thb)  |
+| **World of Wizards Civilization**        | SkyderEfterLyde | 1.14.2  | dehn.io:25568       | -  |
 | **Nine Realms of Asgard** | The Fallen  | 1.13.2  | mc.nine-realms.pro  | [Asgard](https://discord.gg/kH7GjEv) |
