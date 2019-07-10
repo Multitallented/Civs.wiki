@@ -25,7 +25,7 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 * /cv rename <old name> <new name> - Renames a town
 * /cv reset <player name> - Deletes all regions and removes all player data for that player (civs.admin permission required)
 * /cv sell <amount> - Sells the region you are standing in (only works on sellable regions ie: housing)
-* /cv tax <amount> - Sets the daily tax for the town (only available to certain government types)
+* /cv tax [town name] [amount] - Sets the daily tax for the town (only available to certain government types)
 * /cv withdraw <amount> - Withdraws money from the town bank (only available to town owners)
 
 ### Permissions:
