@@ -14,26 +14,26 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 * [x] [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (Optional)
 
 ### Commands:
-* /cv - opens the menu
-* /cv town [town name] - creates a town using the town type block you are holding at the location you are standing
-* /cv toggleann - toggles on/off the periodic hints in chat
-* /cv accept - Accepts a town invite
-* /cv bounty [player|town name] [amount] - Sets a bounty on a player or town
-* /cv newday - Runs a new day cycle (civs.admin permission required)
-* /cv really [old name] [new name] - Renames an alliance
-* /cv reload - Reloads Civs (civs.admin permission required)
-* /cv rename [old name] [new name] - Renames a town
-* /cv reset [player name] - Deletes all regions and removes all player data for that player (civs.admin permission required)
-* /cv sell [amount] - Sells the region you are standing in (only works on sellable regions ie: housing)
-* /cv tax [town name] [amount] - Sets the daily tax for the town (only available to certain government types)
-* /cv withdraw [amount] - Withdraws money from the town bank (only available to town owners)
+* **/cv** - opens the menu
+* **/cv town [town name]** - creates a town using the town type block you are holding at the location you are standing
+* **/cv toggleann** - toggles on/off the periodic hints in chat
+* **/cv accept** - Accepts a town invite
+* **/cv bounty [player|town name] [amount]** - Sets a bounty on a player or town
+* **/cv newday** - Runs a new day cycle (civs.admin permission required)
+* **/cv really [old name] [new name]** - Renames an alliance
+* **/cv reload** - Reloads Civs (civs.admin permission required)
+* **/cv rename [old name] [new name]** - Renames a town
+* **/cv reset [player name]** - Deletes all regions and removes all player data for that player (civs.admin permission required)
+* **/cv sell [amount]** - Sells the region you are standing in (only works on sellable regions ie: housing)
+* **/cv tax [town name] [amount]** - Sets the daily tax for the town (only available to certain government types)
+* **/cv withdraw [amount]** - Withdraws money from the town bank (only available to town owners)
 
 ### Permissions:
-* civs.admin - Lets you bypass protections, override membership, and use other admin features of Civs
-* civs.join - Needed to join a town (defaults to true)
-* civs.choose - Needed to choose a class (not finished, defaults to true)
-* civs.shop - Needed to buy civ items in the shop (defaults to true)
-* civs.create.admin_graveyard - Needed to buy an admin_graveyard region. (see item-types/admin-invisible/admin_graveyard.yml in the default configs)
+* **civs.admin** - Lets you bypass protections, override membership, and use other admin features of Civs
+* **civs.join** - Needed to join a town (defaults to true)
+* **civs.choose** - Needed to choose a class (not finished, defaults to true)
+* **civs.shop** - Needed to buy civ items in the shop (defaults to true)
+* **civs.create.admin_graveyard** - Needed to buy an admin_graveyard region. (see item-types/admin-invisible/admin_graveyard.yml in the default configs)
 
 ### The Team:
 * Multitallented - Lead Dev. (Discord: Private)
