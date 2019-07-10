@@ -4,7 +4,7 @@ The following is a recommended builder order for players that seek to build the 
 2. Build a ranch once you have 96 wheat. The beef will be your first source of income.
 3. Next the lumberyard will provide enough raw materials to fuel your construction. Other buildings like the cobble_quarry, dye_works, sheep_farm, etc. will be helpful.
 4. The coal_shop can sell charcoal from the lumberyard to provide even more income.
-5. Once you have $1,500 make a council_room with leather from the ranch to make your bookshelves.
+5. Once you have $500 make a council_room with leather from the ranch to make your bookshelves.
 6. Next build the settlement, which will give TNT protection within its bounds.
 
 ***
