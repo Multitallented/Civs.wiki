@@ -13,7 +13,7 @@ If the setup was sucessful, a minecart will start transporting items between the
 There's a [video](https://www.youtube.com/watch?v=oIbgkKdl7tU) showing these steps in-game.
 
 ### Limitations
-Conveyors cannot move items to from the same producer to multiple regions. For that, build a conveyor from the producing region to a Warehouse.
+Conveyors cannot move items from the same producer to multiple regions. For that, build a conveyor from the producing region to a Warehouse.
 
 ### List of Conveyor-enabled Regions
 Name | Item
