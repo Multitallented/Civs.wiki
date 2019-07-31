@@ -7,7 +7,7 @@ effects:
 - block_break
 - block_build
 ```
-Some effects can also accept single or multiple arguments. The `arrow_turret` effect, for instance, can accept the damage, speed and spread of the arrows it shoots. The arguments are separated from the effect by a semicolon (`:`), while multiple arguments are separated by a period (`.`):
+Some effects can also accept single or multiple arguments. The `arrow_turret` effect, for instance, can accept the damage, speed and spread of the arrows it shoots. The arguments are separated from the effect by a colon (`:`), while multiple arguments are separated by a period (`.`):
 ```yaml
 effects:
 - arrow_turret:3.30.38
