@@ -1,4 +1,3 @@
-## Effects
 * power_shield
 * indestructible
 * block_break
