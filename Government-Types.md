@@ -1,5 +1,3 @@
-# Government Types
-
 Note: Gov types are configurable. While some things can't be changed about a government type, perks and transitions are completely configurable. The following assumes you're using the default configs (which most people use anyway)
 
 Government types mainly change the mechanics of town ownership, but can also change the economics of the town. Your town's gov type is visible from the town menu. Only the sole owner of a town can change the gov type by clicking on it's icon from the town menu. Gov types can only be changed once per day.
@@ -49,3 +47,31 @@ There are ways of forcing a town to change it's gov type too:
 ### Perks
 * 25% max power increase
 * 10% cost reduction for all housing
+
+## Communism (Red Glazed Terracotta)
+### Core
+* All members get promoted to town owners and can override region ownership (seize the means of production!)
+* Destroy town option disabled in the town menu
+* No taxes/bank
+* All region payout is distributed evenly among all town members
+### Transitions
+* money-gap 40% + revolt 51% => Libertarian Socialism
+* revolt 51% => Democratic Socialism
+### Perks
+* 10% cooldown reduction on factories, mines, and quarries
+* 20% cost reduction for player housing
+
+## Cooperative (Red Stained Glass)
+### Core
+* Once a week, the member with the highest votes (collected throughout the week) becomes the sole owner
+* Region payouts are redistributed. 15% goes to the town bank, the rest is given to each town member based on how many regions that town member has in operation (supposed to be a merit based distribution).
+* Any member who builds a town upgrade or utility will automatically be reimbursed by the bank.
+* No taxes, but the town owner can withdraw from the bank
+### Transitions
+* money-gap 70% => Oligarchy
+* revolt 51% + money-gap 40% => Communism
+* revolt 51% + power 30% => Kraterocracy
+* revolt 51% => Libertarian Socialism
+### Perks
+* 15% payout increase for shops and housing
+* 10% max power increase
