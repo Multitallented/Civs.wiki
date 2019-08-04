@@ -1,4 +1,3 @@
-## Region Effects
 Adding these in a region's definition provides additional effects inside their radius.
 ### Usage
 This would prevent non-members from building or breaking blocks inside the structure's radius:
