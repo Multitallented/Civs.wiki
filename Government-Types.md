@@ -1,0 +1,51 @@
+# Government Types
+
+Note: Gov types are configurable. While some things can't be changed about a government type, perks and transitions are completely configurable. The following assumes you're using the default configs (which most people use anyway)
+
+Government types mainly change the mechanics of town ownership, but can also change the economics of the town. Your town's gov type is visible from the town menu. Only the sole owner of a town can change the gov type by clicking on it's icon from the town menu. Gov types can only be changed once per day.
+
+There are ways of forcing a town to change it's gov type too:
+* inactive: If no town owner sets foot in the town an amount of time
+* money-gap: If a single member or owner of the town has a large % of the total town member's money
+* power: If the town is below an amount of power
+* revolt: If a % of players click the revolt torch in the town menu (which costs 64 gunpowder per player by default)
+
+## Anarchy (Netherrack)
+### Core
+* All members can promote, demote, or remove members in the town
+* All members can invite other players to the town
+* The destroy town button is disabled in the town menu
+* Town owners can override region ownership (which can be pretty chaotic)
+* No taxes/No bank
+### Transitions
+* None. You'll have to promote yourself to owner, demote the other owners, and change the gov type manually.
+### Perks
+* 35% cost reduction on all utilities, defenses, housing, and offense buildings
+* 25% payout increase for all shops
+* 15% cooldown reduction for all utilities, defenses, and inns.
+
+## Capitalism (Lime Stained Glass)
+### Core
+* Once a week, the member with the highest votes (collected throughout the week) becomes the sole owner
+* Members can pay $200 to buy more votes (the first vote is free)
+* Town owners can override region ownership
+* Town owners set taxes and can withdraw from the bank
+### Transitions
+* money-gap 70% => Oligarchy
+* revolt 58% + money-gap 40% => Communism
+* revolt 51% + power 30% => Kraterocracy
+* revolt 61% => Libertarian
+### Perks
+* 10% payout increase for shops and housing
+* 10% max power increase
+
+## Colonialism (Gray Glazed Terracotta)
+### Core
+* When chosen, it demotes all town owners and you choose another town to rule over this one.
+* Owners from the ruling town can override region ownership, set taxes, or widthraw from the bank
+* The destroy town button is disabled in the town menu
+### Transitions
+* revolt 66% => Libertarian
+### Perks
+* 25% max power increase
+* 10% cost reduction for all housing
