@@ -42,7 +42,7 @@ There are ways of forcing a town to change it's gov type too:
 ## Colonialism (Gray Glazed Terracotta)
 ### Core
 * When chosen, it demotes all town owners and you choose another town to rule over this one.
-* Owners from the ruling town can override region ownership, set taxes, or widthraw from the bank
+* Owners from the ruling town can override region ownership, set taxes, or withdraw from the bank
 * The destroy town button is disabled in the town menu
 ### Transitions
 * revolt 66% => Libertarian
