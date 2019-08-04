@@ -1,12 +1,8 @@
-### Civs War System:
-***
+There is no button or command to declare war. Towns can form alliances by clicking a button in the town's menu to set the town as an ally.
 
-Welcome to Civs War System! Here you can find info on how Wars work in the default setup of Civs. This is all optional, you can create your own War System! 
-
-The War:
-
-A war is all based around Bases called "Outposts", they allow you to build Siege Machines that drains the target town power. If a town don't take down the outpost that is attacking their defenses, the town can suffer a downgrade, making it smaller and weaker, if a town reaches Tier 1 (Settlement) and is out of power, the town loses all its protection and can be destroyed by TNT.
-
-Alone a Siege Cannon can take most of the power of a town, but for quicker attacks, players should get in the front lines and attack the town by themselves, reducing the power by killing NPCs or Players that are members of such town.
-
-A town won't be destroyed by receiving attacks in a single night, we believe that if it takes time to build, it also should take time to destroy.            
+Civs wars usually have the following progression:
+1. Build outposts with siege machines near the town you want to destroy. These siege machines warm up, and slowly increase their rate of fire. A fully evolved siege machine destroys 960 power per 24 hours.
+2. You kill players for -12 power and villagers for -4 power.
+3. The enemy uses Catapults, TNT (either placed near the edge of the outpost or shot from cannons) to reduce your outpost's power to zero (so the outpost can be blown up).
+4. You try to stop them by killing them or building walls/waterfalls to block the TNT.
+5. Once the enemy town reaches zero power it will lose an upgrade (the outer ring crumbles to gravel). If a settlement reaches zero power, then it loses it's TNT protections. Have fun blowing up the town.
