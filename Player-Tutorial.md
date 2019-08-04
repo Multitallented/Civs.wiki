@@ -43,11 +43,4 @@ Some buildings required blocks inside its Area to be built. For example, a Lumbe
 
 When I place the blocks I need for Lumberjack Hut, I can simply place the custom chest near the building to claim it as a Civs Region.
 
-## Why it's Worth:
-
-Civs is a unique alternative to other popular Factions / Towny plugins. Our unique regions are the perfect way to transform your dead towns into something new, and of course, alive.
-
-No more dead towns with nothing happening, now you can produce resources even offline!
-Need money? Not a problem, build one of our Shop Regions and sell items to the server!
-Want a respawn place? Here! Build a graveyard, so next time you die, you'll respawn in the nearest one. 
 
