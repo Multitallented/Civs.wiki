@@ -121,3 +121,18 @@ There are ways of forcing a town to change it's gov type too:
 ### Perks
 * 10% daily power increase
 * 15% cooldown reduction for utilities, defenses, and inns
+
+![Fluer de Lis](http://static1.squarespace.com/static/579c2fadbebafbe1a740d5f6/57a00bf5e4fcb54d65bfa9f8/57a9203903596e915f8e02f9/1470701625422/fleur-de-lis-transparent.gif)
+## Fuedalism
+### Core
+* Owners can override region ownership, set taxes, or withdraw from the bank
+* Only town owners can build regions
+### Transitions
+* money-gap 66% => Oligarchy
+* revolt 66% + power 30% => Kraterocracy
+* revolt 75% => Libertarian
+* inactive 3 weeks => Anarchy
+* power 20% => Tribalism
+### Perks
+* 10% daily power increase
+* 20% cost reduction for housing, utilities, mines, quarries, and factories
