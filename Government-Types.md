@@ -108,3 +108,16 @@ There are ways of forcing a town to change it's gov type too:
 * 15% max power increase
 * 10% cooldown reduction for factories, mines, and quarries
 
+![Fascism](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Fascist_Eagle.svg/200px-Fascist_Eagle.svg.png)
+## Dictatorship
+### Core
+* Owners can override region ownership, set taxes, or withdraw from the bank
+### Transitions
+* money-gap 66% => Oligarchy
+* revolt 66% + power 40% => Kraterocracy
+* revolt 75% => Libertarian
+* inactive 3 weeks => Anarchy
+* power 20% => Tribalism
+### Perks
+* 10% daily power increase
+* 15% cooldown reduction for utilities, defenses, and inns
