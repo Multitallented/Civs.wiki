@@ -80,3 +80,31 @@ There are ways of forcing a town to change it's gov type too:
 ### Perks
 * 15% payout increase for shops and housing
 * 10% max power increase
+
+![Vote](https://www.eastfieldcollege.edu/au/govaffairs/votes/publishingimages/vote-464x464.png)
+## Democracy (White Stained Glass)
+### Core
+* Once a week, the member with the highest votes (collected throughout the week) becomes the sole owner
+* Owners can override region ownership, set taxes, or withdraw from the bank
+### Transitions
+* revolt 51% + money-gap 40% => Communism
+* money-gap 60% => Capitalism
+* power 33% + revolt 51% => Kraterocracy
+* revolt 51% => Democratic Socialism
+### Perks
+* 25% max power increase
+
+![Democratic Socialists of America](https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/Democratic_Socialists_of_America_hand_logo.svg/170px-Democratic_Socialists_of_America_hand_logo.svg.png)
+## Democratic Socialism (Cyan Stained Glass)
+### Core
+* Once a week, the member with the highest votes (collected throughout the week) becomes the sole owner
+* Owners can override region ownership, set taxes, or withdraw from the bank
+* All farms, mines, factories, and quarries are public
+### Transitions
+* revolt 51% + money-gap 40% => Communism
+* revolt 51% + power 33% => Kraterocracy
+* revolt 75% => Libertarian Socialism
+### Perks
+* 15% max power increase
+* 10% cooldown reduction for factories, mines, and quarries
+
