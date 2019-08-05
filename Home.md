@@ -6,10 +6,10 @@ Civs is an advanced and powerful Town Management / RPG System plugin. Allowing s
 Civs is the re-written version of the classic plugins: HeroStronghold and Townships. Now supporting the newest version of Spigot (1.13.2 / 1.14.3). The possibilities with the extensive configuration system of Civs are endless, make your own buildings, classes and towns using the simple YAML files.
 
 ### Supported Servers Versions:
-* [x] Latest release supports: Spigot 1.13.2 / 1.14.3
+* [x] Latest release supports: Spigot 1.13.2 / 1.14.x
 
 ### Dependencies:
-* [x] [Spigot 1.13.2 / 1.14.3](https://www.spigotmc.org/) (Hard dependency)
+* [x] [Spigot 1.13.2 / 1.14.x](https://www.spigotmc.org/) (Hard dependency)
 * [x] [Vault](https://www.spigotmc.org/resources/vault.34315/) (Hard dependency)
 * [x] [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (Optional)
 
