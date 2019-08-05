@@ -123,7 +123,7 @@ There are ways of forcing a town to change it's gov type too:
 * 15% cooldown reduction for utilities, defenses, and inns
 
 ![Fleur de Lis](https://www.emoji.co.uk/files/apple-emojis/symbols-ios/844-fleur-de-lis.png)
-## Fuedalism (Cobblestone)
+## Feudalism (Cobblestone)
 ### Core
 * Owners can override region ownership, set taxes, or withdraw from the bank
 * Only town owners can build regions
@@ -148,3 +148,19 @@ There are ways of forcing a town to change it's gov type too:
 * 10% max power increase
 * 25% daily power increase
 * 20% cooldown reduction for utilities, defenses, and inns
+
+![Don't Tread on Me](https://pbs.twimg.com/profile_images/2857299312/af2aac518e453a808b2146a23892b062.png)
+## Libertarian (Yellow Glazed Terracotta)
+### Core
+* No Town Owners
+* No Taxes, No Bank
+* Any town member can invite other players to join the town
+### Transitions
+* money-gap 70% => Oligarchy
+* power 30% + revolt 51% => Anarchy
+* revolt 51% + money-gap 60% => Capitalism
+* revolt 51% + money-gap 30% => Democracy
+* revolt 51% => Meritocracy
+### Perks
+* 15% payout increase for housing
+* 25% cost reduction for housing
