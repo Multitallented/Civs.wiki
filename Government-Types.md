@@ -109,7 +109,7 @@ There are ways of forcing a town to change it's gov type too:
 * 10% cooldown reduction for factories, mines, and quarries
 
 ![Fascism](https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Fascist_Eagle.svg/200px-Fascist_Eagle.svg.png)
-## Dictatorship
+## Dictatorship (Glowstone)
 ### Core
 * Owners can override region ownership, set taxes, or withdraw from the bank
 ### Transitions
@@ -122,8 +122,8 @@ There are ways of forcing a town to change it's gov type too:
 * 10% daily power increase
 * 15% cooldown reduction for utilities, defenses, and inns
 
-![Fluer de Lis](http://static1.squarespace.com/static/579c2fadbebafbe1a740d5f6/57a00bf5e4fcb54d65bfa9f8/57a9203903596e915f8e02f9/1470701625422/fleur-de-lis-transparent.gif)
-## Fuedalism
+![Fleur de Lis](https://www.emoji.co.uk/files/apple-emojis/symbols-ios/844-fleur-de-lis.png)
+## Fuedalism (Cobblestone)
 ### Core
 * Owners can override region ownership, set taxes, or withdraw from the bank
 * Only town owners can build regions
@@ -136,3 +136,15 @@ There are ways of forcing a town to change it's gov type too:
 ### Perks
 * 10% daily power increase
 * 20% cost reduction for housing, utilities, mines, quarries, and factories
+
+![Orc Skull](http://www.orca-cola.com/Leaderboard/teamlogos/Logo_Orc_01_0.texture.png)
+## Kraterocracy (Black Glazed Terracotta)
+### Core
+* If a member kills an owner, then they swap ranks.
+* Owners can override region ownership, set taxes, or withdraw from the bank
+### Transitions
+* inactive 2 weeks => Anarchy
+### Perks
+* 10% max power increase
+* 25% daily power increase
+* 20% cooldown reduction for utilities, defenses, and inns
