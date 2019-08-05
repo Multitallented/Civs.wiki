@@ -23,6 +23,7 @@ There are ways of forcing a town to change it's gov type too:
 * 25% payout increase for all shops
 * 15% cooldown reduction for all utilities, defenses, and inns.
 
+![Enjoy Capitalism](http://static1.squarespace.com/static/56eddde762cd9413e151ac92/570cb87b5bd33022b93a0272/5c3c54d188251b8b3c768c83/1547553691215/coke+capitalism.jpg?format=1500w)
 ## Capitalism (Lime Stained Glass)
 ### Core
 * Once a week, the member with the highest votes (collected throughout the week) becomes the sole owner
@@ -38,6 +39,7 @@ There are ways of forcing a town to change it's gov type too:
 * 10% payout increase for shops and housing
 * 10% max power increase
 
+![British East India Company](https://tgkg.files.wordpress.com/2007/01/eic.JPG)
 ## Colonialism (Gray Glazed Terracotta)
 ### Core
 * When chosen, it demotes all town owners and you choose another town to rule over this one.
@@ -49,6 +51,7 @@ There are ways of forcing a town to change it's gov type too:
 * 25% max power increase
 * 10% cost reduction for all housing
 
+![Red Star Hammer and Sickle](https://ipfs.io/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/I/m/Communist_star.svg.png)
 ## Communism (Red Glazed Terracotta)
 ### Core
 * All members get promoted to town owners and can override region ownership (seize the means of production!)
@@ -62,6 +65,7 @@ There are ways of forcing a town to change it's gov type too:
 * 10% cooldown reduction on factories, mines, and quarries
 * 20% cost reduction for player housing
 
+![Mondragon Humanity At Work](http://www.cikautxo.es/assets/img/logo/mondragon.jpg)
 ## Cooperative (Red Stained Glass)
 ### Core
 * Once a week, the member with the highest votes (collected throughout the week) becomes the sole owner
