@@ -81,7 +81,7 @@ There are ways of forcing a town to change it's gov type too:
 * 15% payout increase for shops and housing
 * 10% max power increase
 
-![Vote](https://www.eastfieldcollege.edu/au/govaffairs/votes/publishingimages/vote-464x464.png)
+![Vote](https://cdn.pixabay.com/photo/2016/04/10/07/24/vote-1319435__340.png)
 ## Democracy (White Stained Glass)
 ### Core
 * Once a week, the member with the highest votes (collected throughout the week) becomes the sole owner
