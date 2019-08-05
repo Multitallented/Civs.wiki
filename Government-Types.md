@@ -8,6 +8,7 @@ There are ways of forcing a town to change it's gov type too:
 * power: If the town is below an amount of power
 * revolt: If a % of players click the revolt torch in the town menu (which costs 64 gunpowder per player by default)
 
+![Anarchy Symbol](https://icon2.kisspng.com/20180202/bsq/kisspng-anarchy-symbol-anarchism-sign-clip-art-anarchy-png-transparent-image-5a73ffbe59d9a8.4425814415175515503681.jpg)
 ## Anarchy (Netherrack)
 ### Core
 * All members can promote, demote, or remove members in the town
