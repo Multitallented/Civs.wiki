@@ -164,3 +164,21 @@ There are ways of forcing a town to change it's gov type too:
 ### Perks
 * 15% payout increase for housing
 * 25% cost reduction for housing
+
+![Confederacion Nacional del Trabajo](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Logo_CNT.svg/175px-Logo_CNT.svg.png)
+## Libertarian Socialism
+### Core
+* No Town Owners
+* No Taxes, No Bank
+* Any town member can invite other players to join the town
+* All farms, mines, factories, and quarries are public
+### Transitions
+* money-gap 70% => Oligarchy
+* power 30% + revolt 51% => Anarchy
+* revolt 51% + money-gap 60% => Capitalism
+* revolt 51% + money-gap 30% => Democratic Socialism
+* revolt 51% => Meritocracy
+### Perks
+* 10% cooldown reduction for all factories, mines, and quarries
+* 10% payout increase for housing
+* 10% cost reduction for all housing
