@@ -52,12 +52,19 @@ effects:      # The effects of this building.
 period: 300   # The cooldown in seconds por region cycle of production. 
 upkeep:
   0:
-    reagents:
-    - STONE_PICKAXE
-    input:
-    - STONE_SHOVEL
-    output:
-    - COBBLESTONE*10
-    power-input: 1
-    power-output: 1
+    reagents:        # The items required to be inside the region
+    - STONE_PICKAXE  # chest for the production cycle success.
+
+    input:           # The items consumed by the region after  
+    - STONE_SHOVEL   # the end of each successful cycle. 
+
+    output:          # The items produced by the region after  
+    - COBBLESTONE*10 # the end of each successful cycle. 
+
+    power-input: 1   # The power consumed by this region.
+    power-output: 1  # The power produced by this region.
+
+    payout: 1        # Positive values grants money, and negative takes.
 ```
+
+[Effects - Regions](https://github.com/Multitallented/Civs/wiki/Region-Effects-(config))
