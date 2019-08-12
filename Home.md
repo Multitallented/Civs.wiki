@@ -22,6 +22,7 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 * **/cv newday** - Runs a new day cycle (civs.admin permission required)
 * **/cv really [old name] [new name]** - Renames an alliance
 * **/cv reload** - Reloads Civs (civs.admin permission required)
+* **/cv advancetut [player name]** - Advances the player one step further on their current tutorial path.
 * **/cv rename [old name] [new name]** - Renames a town
 * **/cv reset [player name]** - Deletes all regions and removes all player data for that player (civs.admin permission required)
 * **/cv sell [amount]** - Sells the region you are standing in (only works on sellable regions ie: housing)
