@@ -49,7 +49,7 @@ effects:      # The effects of this building.
 - block_break # There is a link for the list of all region effects
 - block_build # in the end of this document.
 
-period: 300   # The cooldown in seconds por region cycle of production. 
+period: 300   # The cooldown in seconds per region cycle of production. 
 upkeep:
   0:
     reagents:        # The items required to be inside the region
