@@ -13,7 +13,8 @@ default:
           - '^!civs.shop'
         items:
           - BEEF*32
-        money: 150```
+        money: 150
+```
 
 ## Rewards
 ### Commands
