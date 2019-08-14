@@ -229,3 +229,28 @@ There are ways of forcing a town to change it's gov type too:
 ### Perks
 * 10% max power increase
 * 30% cooldown reduction on factories, farms, mines, and quarries
+
+![Adinkra Tribe Symbol](https://i.pinimg.com/originals/1e/50/03/1e50036bfb361041dbc2c054c4b5f177.gif)
+## Tribalism (Grass Block)
+### Core
+* Can't invite players who are members of non-allied towns
+* Owners can override region ownership, set taxes, or withdraw from the bank
+### Transitions
+* money-gap 66% => Oligarchy
+* revolt 66% + power 30% => Kraterocracy
+* revolt 75% => Libertarian
+* inactive 3 weeks => Anarchy
+### Perks
+* 10% max power increase
+* 10% daily power increase
+* 10% cooldown reduction for all utilities, defenses, and inns
+
+![Ripped US Flag](https://tr.rbxcdn.com/63e5069f6b5bc0a78cb369b36621944a/420/420/Decal/Png)
+## Idiocracy (Coming Soon)
+### Core
+* Whoever launches the most fireworks and owns the most signs in town with their name on them becomes the town owner for the day
+* Owners can override region ownership, set taxes, or withdraw from the bank
+### Transitions
+* TBD
+### Perks
+* TBD
