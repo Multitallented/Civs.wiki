@@ -213,3 +213,19 @@ There are ways of forcing a town to change it's gov type too:
 ### Perks
 * 25% payout increase for shops and housing
 * 15% daily power increase
+
+![Partido Socialista Logo](https://seeklogo.com/images/P/Partido_Socialista-logo-0C6F7FC8CD-seeklogo.com.png)
+## Socialism (Cyan Glazed Terracotta)
+### Core
+* Owners can override region ownership, set taxes, or withdraw from the bank
+* All farms, mines, factories, and quarries are public
+### Transitions
+* inactive 3 weeks => Anarchy
+* money-gap 70% => Oligarchy
+* revolt 75% + money-gap 40% => Communism
+* revolt 66% + power 30% => Kraterocracy
+* revolt 75% => Libertarian Socialism
+* power 20% => Tribalism
+### Perks
+* 10% max power increase
+* 30% cooldown reduction on factories, farms, mines, and quarries
