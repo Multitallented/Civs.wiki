@@ -166,7 +166,7 @@ There are ways of forcing a town to change it's gov type too:
 * 25% cost reduction for housing
 
 ![Confederacion Nacional del Trabajo](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Logo_CNT.svg/175px-Logo_CNT.svg.png)
-## Libertarian Socialism
+## Libertarian Socialism (Orange Glazed Terracotta)
 ### Core
 * No Town Owners
 * No Taxes, No Bank
@@ -182,3 +182,34 @@ There are ways of forcing a town to change it's gov type too:
 * 10% cooldown reduction for all factories, mines, and quarries
 * 10% payout increase for housing
 * 10% cost reduction for all housing
+
+![Medal](https://img.icons8.com/dusk/2x/medal2.png)
+## Meritocracy (Purple Glazed Terracotta)
+### Core
+* Whoever has the most kill points and highest cost buildings in town becomes the town owner at the end of the day
+* Owners can override region ownership, set taxes, or withdraw from the bank
+### Transitions
+* inactive 4 weeks => Anarchy
+* money-gap 70% => Oligarchy
+* revolt 51% + money-gap 40% => Communism
+* revolt 51% => Kraterocracy
+* power 20% => Tribalism
+### Perks
+* 15% max power increase
+* 5% daily power increase
+* 15% cooldown reduction on farms, mines, quarries, factories, utilities, defenses, and inns
+
+![Dollar Symbol](https://7icons.files.wordpress.com/2010/08/usdollarsign256.png?w=256&h=256)
+## Oligarchy (Lime Glazed Terracotta)
+### Core
+* Members can buy a promotion for themselves which costs twice the cost of the town's upgrade level ($2000 for settlement, $6000 for hamlet, etc) The money from this purchase is distributed among the current town owners.
+* Similarly, town members can pay that price to demote or remove any member or owner
+* Owners can override region ownership, set taxes, or withdraw from the bank
+### Transitions
+* revolt 66% + power 30% => Kraterocracy
+* revolt 75% => Communism
+* inactive 4 weeks => Anarchy
+* power 20% => Tribalism
+### Perks
+* 25% payout increase for shops and housing
+* 15% daily power increase
