@@ -51,7 +51,7 @@ There are ways of forcing a town to change it's gov type too:
 * 25% max power increase
 * 10% cost reduction for all housing
 
-![Red Star Hammer and Sickle](https://www.pngkit.com/png/full/910-9101128_the-soviet-union-clipart-flag-hammer-and-sickle.png)
+![Hammer and Sickle](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/i/473c5afc-a6fb-49d8-a4d5-35ae89d82e9c/d11e88q-5a40d2f9-5636-4f92-95fa-952af22f337e.png)
 ## Communism (Red Glazed Terracotta)
 ### Core
 * All members get promoted to town owners and can override region ownership (seize the means of production!)
