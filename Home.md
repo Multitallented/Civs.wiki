@@ -44,5 +44,5 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 | Server Name               | Owner       | Version | IP Address          | Discord Link |
 | ------------------------- |:-----------:|:-------:|:-------------------:|:-------------:|
 | **World of Wizards Civilization**        | SkyderEfterLyde | 1.14.3  | dehn.io:25568       | -  |
-| **Nine Realms of Asgard** | The Fallen  | 1.13.2  | mc.nine-realms.pro  | [Asgard](https://discord.gg/kH7GjEv) |
-| **-** | Multitallented  | 1.14.3  | proxis.us:25652  | - |
+| **HollowSeas** | LoJoSho | 1.14.4 | civs.hollowseas.com | https://discord.gg/2SMRZhU |
+| **-** | Multitallented  | 1.14.4  | proxis.us:25652  | - |
