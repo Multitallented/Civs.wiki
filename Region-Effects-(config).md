@@ -32,7 +32,7 @@ block_use | Disable block interaction inside the region to non members.
 deny_mob_spawn | Blocks mob spawning inside the region.
 housing:amount | Increases the cap on how many players can join your town.
 tnt_cannon | Makes the region a cannon that shoots TNT.
-villager | Increases your population by 1 and spawns a villager.
+villager:amount | Increases your population by amount and spawns villagers over time (set in config.yml). If you leave amount blank, then it defaults to 1.
 cant_override | Prevents town owners from overriding region ownership.
 public_graveyard | A public version of the graveyard, allows players to respawn in this region.
 graveyard | Allows town members to respawn in this region.
