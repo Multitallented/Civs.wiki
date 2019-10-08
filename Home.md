@@ -12,6 +12,7 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 * [x] [Spigot 1.13.2 / 1.14.x](https://www.spigotmc.org/) (Hard dependency)
 * [x] [Vault](https://www.spigotmc.org/resources/vault.34315/) (Hard dependency)
 * [x] [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (Optional)
+* [x] [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/) (Optional)
 
 ### Commands:
 * **/cv** - opens the menu
