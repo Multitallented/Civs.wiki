@@ -52,6 +52,7 @@ effects:      # The effects of this building.
 period: 300   # The cooldown in seconds per region cycle of production. 
 upkeep:
   0:
+    perm: "civs.admin" # This makes it so this region only runs this upkeep if a player with the "civs.admin" permission is an owner of the region
     reagents:        # The items required to be inside the region
     - STONE_PICKAXE  # chest for the production cycle success.
 
