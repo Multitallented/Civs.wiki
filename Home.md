@@ -46,4 +46,3 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 | ------------------------- |:-----------:|:-------:|:-------------------:|:-------------:|
 | **Vanguard**        | Whisperer195 | 1.14.4  | Vanguardmc.apexmc.co | https://discord.gg/advFuVd |
 | **HollowSeas** | LoJoSho | 1.14.4 | civs.hollowseas.com | https://discord.gg/2SMRZhU |
-| **-** | Multitallented  | 1.14.4  | proxis.us:25652  | - |
