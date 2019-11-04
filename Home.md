@@ -48,3 +48,4 @@ Civs is the re-written version of the classic plugins: HeroStronghold and Townsh
 | **HollowSeas** | LoJoSho | 1.14.4 | civs.hollowseas.com | https://discord.gg/2SMRZhU |
 | **ExtremePro Survival** | Resoluciones | 1.14.4 | 198.50.183.66:25573 | https://discord.gg/xbE3nq9 |
 | **MothCraft** | MothGirlMusic | 1.14.4 | mc.mothnet.xyz | -  |
+| **AgoriaCraft** | Niskey | 1.14.4 | play.agoriacraft.com | https://discord.gg/stJNDK |
