@@ -27,5 +27,5 @@ List of public functions I promise not to change:
 
 ## RegionType
 * RegionType regionType = (RegionType) ItemManager.getInstance().getItemType(region.getType());
-* String regionTypeName = regionType.getRebuild(); // region type name of the child region
+* List<String> regionTypeName = regionType.getRebuild(); // region type names of the child regions
 * boolean mustRebuild = regionType.getRebuildRequired(); // boolean of whether or not the region needs to be upgraded or can be built as a standalone
