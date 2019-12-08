@@ -29,3 +29,20 @@ List of public functions I promise not to change:
 * RegionType regionType = (RegionType) ItemManager.getInstance().getItemType(region.getType());
 * List<String> regionTypeName = regionType.getRebuild(); // region type names of the child regions
 * boolean mustRebuild = regionType.getRebuildRequired(); // boolean of whether or not the region needs to be upgraded or can be built as a standalone
+
+## Events
+* PlayerEnterRegionEvent
+* PlayerExitRegionEvent
+* PlayerEnterTownEvent
+* PlayerExitTownEvent
+* PlayerInRegionEvent (triggered about every 2 seconds when a player is in a region)
+* PlayerInTownEvent (triggered about every 2 seconds when a player is in a town)
+* RegionCreatedEvent
+* RegionDestroyedEvent
+* TownCreatedEvent
+* RenameTownEvent
+* TownEvolveEvent (When a town gets upgraded)
+* TownDevolveEvent (When a town gets downgraded)
+* TownDestroyedEvent
+* RegionTickEvent (triggered about every 2 seconds for each region)
+* RegionUpkeepEvent (when a region has a successful upkeep of any type)
