@@ -9,9 +9,11 @@ Civs is the re-written and remastered version of the classic plugins: HeroStrong
 
 ### Supported Servers Versions:
 * [x] 1.15
-* [x] 1.15
+* [x] 1.14.4
+* [x] 1.13.2
+
 ### Dependencies:
-* [x] [Spigot 1.13.2 / 1.14.x](https://www.spigotmc.org/) (Hard dependency)
+* [x] [Spigot 1.13.2 >> 1.15](https://www.spigotmc.org/) (Hard dependency)
 * [x] [Vault](https://www.spigotmc.org/resources/vault.34315/) (Hard dependency)
 * [x] [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (Optional)
 * [x] [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/) (Optional)
@@ -41,7 +43,7 @@ Civs is the re-written and remastered version of the classic plugins: HeroStrong
 
 ### The Team:
 * Multitallented - Lead Dev. (Discord: Private)
-* Louis - Docs and Test Server. (Discord: Louis Clockworker#3819)
+* Louis - Docs and Test Server. (Discord: Rumi Clockworker#3819)
 
 ### Servers:
 | Server Name               | Owner       | Version | IP Address          | Discord Link |
