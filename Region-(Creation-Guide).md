@@ -55,7 +55,7 @@ upkeep:
     # This makes it so this region only runs this upkeep if a player 
     # with the "civs.admin" permission is an owner of the region
     perm: "civs.admin"
-    # Run a command when the region upkeeps (see [Commands](https://github.com/Multitallented/Civs/wiki/Tutorial-Config#commands)
+    # Run a command when the region upkeeps (see https://github.com/Multitallented/Civs/wiki/Tutorial-Config#commands )
     command: ^warp dungeon
  
     reagents:        # The items required to be inside the region
