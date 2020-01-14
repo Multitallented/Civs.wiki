@@ -17,3 +17,4 @@ Civs has a Placeholder function when PlaceholderAPI is loaded on the server, all
 | %civs_highestbounty%     | Highest bounty value.             | Working |
 | %civs_mana%              | Player's current mana.            | Pending |
 | %civs_nation%            | Shows player biggest Alliance     | Working |
+| %civs_chatchannel%       | Shows current chat channel name   | Working |
