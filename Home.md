@@ -21,6 +21,7 @@ Civs is the re-written and remastered version of the classic plugins: HeroStrong
 ### Commands:
 * **/cv** - opens the menu
 * **/cv town [town name]** - creates a town using the town type block you are holding at the location you are standing
+* **/cv invite [player] [town name]** - invite a player to your town
 * **/cv toggleann** - toggles on/off the periodic hints in chat
 * **/cv accept** - Accepts a town invite
 * **/cv bounty [player|town name] [amount]** - Sets a bounty on a player or town
