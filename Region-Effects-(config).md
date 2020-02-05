@@ -45,6 +45,6 @@ raid_port | Teleport the user to a random place inside the target town.
 charging_raid_port | Charges the Raid Port.
 drain_power:period.damage | Drains power from the target town.
 charging_drain_power | Charges the Drain Power.
-potion:TYPE.duration.level.chance.cooldown | Applies the potion effect to members of the region when they are inside. Examples: `potion:FAST_DIGGING.160.1.100.120` gives fast digging to members for 160 seconds 100% of the time. Applies this buff every 2 minutes. `potion:^BLINDNESS.80.1.25,^SLOW.40.2.50,^WEAKNESS.80.1.25` has 25% chance to give blindness or weakness, but a 50% chance to give slow to non-members.
+potion:TYPE.time.level.chance.cooldown | Applies the potion effect to members of the region when they are inside. Examples: `potion:FAST_DIGGING.160.1.100.120` gives fast digging to members for 160 seconds 100% of the time. Applies this buff every 2 minutes. `potion:^BLINDNESS.80.1.25,^SLOW.40.2.50,^WEAKNESS.80.1.25` has 25% chance to give blindness or weakness, but a 50% chance to give slow to non-members.
 jammer:radius.destination.cooldown | Example: `jammer:100.30.40` Changes the destination of a teleport. The teleport must travel within 100 blocks of the jammer. The new destination will be a random block 30 blocks away from the jammer. The intercepted player will not be able to teleport for 40 seconds.
 warehouse | Allows the region to teleport items to other regions that need those items. The region will also move items from its central chest to other chests in the region.
