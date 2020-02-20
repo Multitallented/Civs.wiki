@@ -44,7 +44,7 @@ Civs is the re-written and remastered version of the classic plugins: HeroStrong
 
 ### The Team:
 * Multitallented - Lead Dev. (Discord: Private)
-* Louis - Docs and Test Server. (Discord: Rumi Clockworker#3819)
+* Louis - Docs and Test Server. (Discord: Rumi ExMachina#3819)
 
 ### Servers:
 | Server Name               | Owner       | Version | IP Address          | Discord Link |
