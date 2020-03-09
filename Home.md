@@ -1,22 +1,31 @@
 ![](https://i.imgur.com/6otIDLK.png)
-***
-### Overview and General Info:
-Welcome to the Official Civs Wiki! Here you will find information about our plugin and its functionalities. Civs is an advanced and powerful Town / Government Management Plugin, focusing on the progression of Towns and Empires across your Minecraft Server, transform it into a land of thriving metropolises, mighty empires and fearsome raiders.
 
-In Civs, all kinds of players have a role, being it a builder, a fighter or even a miner! Work together to form powerful alliances with your neighbors, or fight them for control over the land, its your choice!
+***
+
+### Overview and General Info:
+Welcome to the Official Civs Wiki! Here you can find information on how to customize and utilize our plugin with all its functionalities. Civs is an advanced, customizable and powerful Town / Government Plugin, focused on the building of Towns and Empires across your Minecraft Server, with Civs, your players can transform the world into a land of thriving commercial Metropolises, mighty military Empires and fearsome Raider camps.
+
+In Civs, all your players have a crucial role in the progression of their towns, being them Builders to assemble mighty fortresses, fighters to protect and attack towns, or even miners and farmers to provide resources to fuel the economy of your cities. Work together and form everlasting alliances with your neighbors or embrace them with fire and steel, crushing all those who oppose your mighty empire!
+
+***
 
 Civs is the re-written and remastered version of the classic plugins: HeroStronghold and Townships. Now, with even more features and supporting the newest versions of Spigot (1.13.2 / 1.14.4 / 1.15). The possibilities with the extensive configuration system of Civs are endless, make your own buildings, towns and governments using the easy to learn YAML files.
 
+***
+
 ### Supported Servers Versions:
-* [x] 1.15
+* [x] 1.15.2
 * [x] 1.14.4
 * [x] 1.13.2
 
 ### Dependencies:
-* [x] [Spigot 1.13.2 >> 1.15](https://www.spigotmc.org/) (Hard dependency)
+* [x] [Spigot 1.13.2 >> 1.15.2](https://www.spigotmc.org/) (Hard dependency)
 * [x] [Vault](https://www.spigotmc.org/resources/vault.34315/) (Hard dependency)
+* [x] An Economy Plugin with Vault support (Hard dependency)
 * [x] [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (Optional)
 * [x] [MMOItems](https://www.spigotmc.org/resources/mmoitems-premium.39267/) (Optional)
+
+***
 
 ### Commands:
 * **/cv** - opens the menu
@@ -42,16 +51,21 @@ Civs is the re-written and remastered version of the classic plugins: HeroStrong
 * **civs.shop** - Needed to buy civ items in the shop (defaults to true)
 * **civs.create.admin_graveyard** - Needed to buy an admin_graveyard region. (see item-types/admin-invisible/admin_graveyard.yml in the default configs)
 
-### The Team:
+***
+
+### The Team & Support:
 * Multitallented - Lead Dev. (Discord: Private)
 * Louis - Docs and Test Server. (Discord: Rumi ExMachina#3819)
+* Discord Server: [G.E.A.R.S.](https://discord.gg/KDqVjdx)
+
+***
 
 ### Servers:
-| Server Name               | Owner       | Version | IP Address          | Discord Link |
-| ------------------------- |:-----------:|:-------:|:-------------------:|:-------------:|
-| **Vanguard**        | Whisperer195 | 1.14.4  | Vanguardmc.apexmc.co | https://discord.gg/advFuVd |
-| **HollowSeas** | LoJoSho | 1.14.4 | civs.hollowseas.com | https://discord.gg/2SMRZhU |
-| **ExtremePro Survival** | Resoluciones | 1.14.4 | 198.50.183.66:25573 | https://discord.gg/xbE3nq9 |
-| **MothCraft** | MothGirlMusic | 1.14.4 | mc.mothnet.xyz | -  |
-| **AgoriaCraft** | Niskey | 1.14.4 | play.agoriacraft.com | https://discord.gg/stJNDK |
-| **PearlandMC** | LesserPuggles | 1.15.2 | play.pearlandmc.pro | https://discord.gg/mS3abta |
+| Server Name               | Owner         | Version | IP Address            | Discord Link               |
+| ------------------------- |:-------------:|:-------:|:---------------------:|:--------------------------:|
+| **Vanguard**              | Whisperer195  | 1.14.4  | Vanguardmc.apexmc.co  | https://discord.gg/advFuVd |
+| **HollowSeas**            | LoJoSho       | 1.14.4  | civs.hollowseas.com   | https://discord.gg/2SMRZhU |
+| **ExtremePro Survival**   | Resoluciones  | 1.14.4  | 198.50.183.66:25573   | https://discord.gg/xbE3nq9 |
+| **MothCraft**             | MothGirlMusic | 1.14.4  | mc.mothnet.xyz        | -                          |
+| **AgoriaCraft**           | Niskey        | 1.14.4  | play.agoriacraft.com  | https://discord.gg/stJNDK  |
+| **PearlandMC**            | LesserPuggles | 1.15.2  | play.pearlandmc.pro   | https://discord.gg/mS3abta |
