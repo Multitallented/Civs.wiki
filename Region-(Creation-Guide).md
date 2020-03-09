@@ -67,6 +67,10 @@ upkeep:
     output:               # The items produced by the region after  
     - COBBLESTONE*10      # the end of each successful cycle. 
     - mi:MATERIAL.Salt*20 # MMOItems item.
+    
+    exp: 10               # Adds 10 experience points towards evolve effect.
+                          # Use it to evolve buildings into another one after
+                          # X successful upkeeps.    
 
     power-input: 1   # The power consumed by this region.
     power-output: 1  # The power produced by this region.
