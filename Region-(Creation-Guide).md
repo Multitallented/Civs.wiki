@@ -8,7 +8,8 @@ icon: CHEST  # How the region appears in the world as a physical block. If you'r
 
 shop-icon: GRASS_BLOCK # Any item here, this defines how you want it to be displayed in the shop. 
 
-dynmap-marker: cutlery # [A Dynmap Icon](https://github.com/Multitallented/Civs/wiki/Dynmap) label. Leave blank if you don't want an icon
+dynmap-marker: cutlery # [A Dynmap Icon](https://github.com/Multitallented/Civs/wiki/Dynmap) label. 
+                       # Leave blank if you don't want an icon
 
 name: Test_Region # Name of the region. Must be unique.
 
