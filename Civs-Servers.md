@@ -13,12 +13,13 @@ Then send Rumi a message including:
 * [x] Discord Link:
 
 ### Servers:
-| Server Name               | Owner                | Version | IP Address             | Discord Link               |
-| ------------------------- |:--------------------:|:-------:|:----------------------:|:--------------------------:|
-| **Vanguard**              | Whisperer195         | 1.14.4  | Vanguardmc.apexmc.co   | https://discord.gg/advFuVd |
-| **HollowSeas**            | LoJoSho              | 1.14.4  | civs.hollowseas.com    | https://discord.gg/2SMRZhU |
-| **ExtremePro Survival**   | Resoluciones         | 1.14.4  | 198.50.183.66:25573    | https://discord.gg/xbE3nq9 |
-| **MothCraft**             | MothGirlMusic        | 1.14.4  | mc.mothnet.xyz         | -                          |
-| **AgoriaCraft**           | Niskey               | 1.14.4  | play.agoriacraft.com   | https://discord.gg/stJNDK  |
-| **PearlandMC**            | LesserPuggles        | 1.15.2  | play.pearlandmc.pro    | https://discord.gg/mS3abta |
-| **Outsiders MC**          | The Outsiders Stream | 1.15.2  | mc.theoutsiders.stream | https://discord.gg/PmjNe2v |
+| Server Name               | Owner                | Version | IP Address              | Discord Link               |
+| ------------------------- |:--------------------:|:-------:|:-----------------------:|:--------------------------:|
+| **Vanguard**              | Whisperer195         | 1.14.4  | Vanguardmc.apexmc.co    | https://discord.gg/advFuVd |
+| **HollowSeas**            | LoJoSho              | 1.14.4  | civs.hollowseas.com     | https://discord.gg/2SMRZhU |
+| **ExtremePro Survival**   | Resoluciones         | 1.14.4  | 198.50.183.66:25573     | https://discord.gg/xbE3nq9 |
+| **MothCraft**             | MothGirlMusic        | 1.14.4  | mc.mothnet.xyz          | -                          |
+| **AgoriaCraft**           | Niskey               | 1.14.4  | play.agoriacraft.com    | https://discord.gg/stJNDK  |
+| **PearlandMC**            | LesserPuggles        | 1.15.2  | play.pearlandmc.pro     | https://discord.gg/mS3abta |
+| **Outsiders MC**          | The Outsiders Stream | 1.15.2  | mc.theoutsiders.stream  | https://discord.gg/PmjNe2v |
+| **Alternate Earth**       | AlternateEarthMC     | 1.15.2  | play.alternateearth.xyz | https://discord.gg/Cjna9eG |
