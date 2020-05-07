@@ -23,3 +23,4 @@ Then send Rumi a message including:
 | **PearlandMC**            | LesserPuggles        | 1.15.2  | play.pearlandmc.pro     | https://discord.gg/mS3abta |
 | **Outsiders MC**          | The Outsiders Stream | 1.15.2  | mc.theoutsiders.stream  | https://discord.gg/PmjNe2v |
 | **Alternate Earth**       | AlternateEarthMC     | 1.15.2  | play.alternateearth.xyz | https://discord.gg/Cjna9eG |
+| **Demogexia**             | HyperVx2             | 1.15.2  | play.demogexia.site     | https://discord.gg/aFv7pMf |
