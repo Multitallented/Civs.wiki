@@ -1,6 +1,3 @@
-# Civs Server List
-
-
 Welcome to the Civs Community Server list. Here you can find servers that are running our plugin if you are looking for a play-test or just want to survive with other players. 
 
 Please note, not all servers are up and running, this list will be cleared soon to filter active servers! If you own a server on this list and want it to remain there, please send us a message confirming that it is still active!
