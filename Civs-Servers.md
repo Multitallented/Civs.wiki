@@ -1,19 +1,25 @@
 # Civs Server List
 
+
+Welcome to the Civs Community Server list. Here you can find servers that are running our plugin if you are looking for a play-test or just want to survive with other players. 
+
+Please note, not all servers are up and running, this list will be cleared soon to filter active servers! If you own a server on this list and want it to remain there, please send us a message confirming that it is still active!
 ***
+### If you are a:
+* [x] Player: Here you can find servers running Civs to play and meet other players! Here your journey begins.
+* [x] Server Owner: Are you a server owner using Civs? Great! If you desire, you can send a request on our GitHub Issues using the appropriate format and we will analise your submission, this might take ranging from a few hours to 1-3 days. After that, your server (_if accepted_) will be added to the list down below. 
+***
+### Issue Format for server Owners:
 
-Here is a list of known Minecraft Servers using our plugin. Want to join this list? Please send a Friend Request to: 
-**Rumi ExMachina#3819**
-
-Then send Rumi a message including:
-* [x] IP:
-* [x] Name:
+* [x] Server Name:
 * [x] Owner:
 * [x] Version:
-* [x] Discord Link:
-
+* [x] IP Address:
+* [x] Discord Guild Link:
+* [x] _**Owner Contact Discord**_:
+***
 ### Servers:
-| Server Name               | Owner                | Version | IP Address              | Discord Link               |
+| Server Name               | Owner                | Version | IP Address              | Discord Guild Link         |
 | ------------------------- |:--------------------:|:-------:|:-----------------------:|:--------------------------:|
 | **HollowSeas**            | LoJoSho              | 1.15.2  | civs.hollowseas.com     | https://discord.gg/SMyH3ew |
 | **Vanguard**              | Whisperer195         | 1.14.4  | Vanguardmc.apexmc.co    | https://discord.gg/advFuVd |
