@@ -61,7 +61,7 @@ Here is a list of the permissions for Civs.
 
 ### The Team & Support:
 * Multitallented - Lead Dev. (Discord: Private)
-* Louis - Docs and Test Server. (Discord: RumiExMachina#3819)
+* Louis - Docs. (Discord: RumiExMachina#3819)
 * Discord Server: [G.E.A.R.S.](https://discord.gg/KDqVjdx)
 
 ***
