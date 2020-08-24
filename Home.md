@@ -9,17 +9,18 @@ In Civs, all your players have a crucial role in the progression of their towns,
 
 ***
 
-Civs is the re-written and remastered version of the classic plugins: HeroStronghold and Townships. Now, with even more features and supporting the newest versions of Spigot (1.13.2 / 1.14.4 / 1.15). The possibilities with the extensive configuration system of Civs are endless, make your own buildings, towns and governments using the easy to learn YAML files.
+Civs is the re-written and remastered version of the classic plugins: HeroStronghold and Townships. Now, with even more features and supporting the newest versions of Spigot (1.13.2 / 1.14.4 / 1.15 / 1.16). The possibilities with the extensive configuration system of Civs are endless, make your own buildings, towns and governments using the easy to learn YAML files.
 
 ***
 
 ### Supported Servers Versions:
+* [x] 1.16.X
 * [x] 1.15.2
 * [x] 1.14.4
 * [x] 1.13.2
 
 ### Dependencies:
-* [x] [Spigot 1.13.2 >> 1.15.2](https://www.spigotmc.org/) (Hard dependency)
+* [x] [Spigot 1.13.2 >> 1.16.2](https://www.spigotmc.org/) (Hard dependency)
 * [x] [Vault](https://www.spigotmc.org/resources/vault.34315/) (Hard dependency)
 * [x] An Economy Plugin with Vault support (Hard dependency)
 * [x] [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (Optional)
@@ -60,7 +61,7 @@ Here is a list of the permissions for Civs.
 
 ### The Team & Support:
 * Multitallented - Lead Dev. (Discord: Private)
-* Louis - Docs and Test Server. (Discord: Rumi ExMachina#3819)
+* Louis - Docs and Test Server. (Discord: RumiExMachina#3819)
 * Discord Server: [G.E.A.R.S.](https://discord.gg/KDqVjdx)
 
 ***
