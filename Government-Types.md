@@ -142,7 +142,7 @@ There are ways of forcing a town to change it's gov type too:
 * 10% daily power increase
 * 20% cost reduction for housing, utilities, mines, quarries, and factories
 
-![Orc Skull](http://www.orca-cola.com/Leaderboard/teamlogos/Logo_Orc_01_0.texture.png)
+![Orc Skull](https://i.pinimg.com/originals/fb/54/50/fb5450d514f3b564526123d63950bae2.jpg)
 ## Kraterocracy (Black Glazed Terracotta)
 ### Core
 * If a member kills an owner, then they swap ranks.
