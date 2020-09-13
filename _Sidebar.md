@@ -1,6 +1,6 @@
   * [Home](https://github.com/Multitallented/Civs/wiki)
   * [Community Server List](https://github.com/Multitallented/Civs/wiki/Community-Server-List)
-  * Official Content [WIP]
+  * [Premium vs Free](https://github.com/Multitallented/Civs/wiki/Premium-vs-Free)
 * **Towns/Regions:**
   * [Town (Effects)](https://github.com/Multitallented/Civs/wiki/Town-Effects-(config))
   * [Region (Effects)](https://github.com/Multitallented/Civs/wiki/Region-Effects-(config))
