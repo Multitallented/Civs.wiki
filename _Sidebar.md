@@ -1,7 +1,6 @@
-* **Community:**
-  * [Home](https://github.com/Multitallented/Civs/wiki)
-  * [Community Server List](https://github.com/Multitallented/Civs/wiki/Community-Server-List)
-  * Official Content [WIP]
+[Home](https://github.com/Multitallented/Civs/wiki)
+[Community Server List](https://github.com/Multitallented/Civs/wiki/Community-Server-List)
+Official Content [WIP]
 * **Towns/Regions:**
   * [Town (Effects)](https://github.com/Multitallented/Civs/wiki/Town-Effects-(config))
   * [Region (Effects)](https://github.com/Multitallented/Civs/wiki/Region-Effects-(config))
