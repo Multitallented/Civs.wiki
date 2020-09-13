@@ -1,3 +1,4 @@
+```yaml
 type: class
 name: default # name that corresponds with the translation file
 icon: PLAYER_HEAD # icon in the class select menu
