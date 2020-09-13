@@ -9,6 +9,7 @@
 * **Classes/Spells:**
   * [Class Config](https://github.com/Multitallented/Civs/wiki/Class-Configuration)
   * [Spell Config](https://github.com/Multitallented/Civs/wiki/Spell-Configuration)
+  * [AntiCheat](https://github.com/Multitallented/Civs/wiki/Anticheat-Support)
 * **Tutorials:**
   * [Player Tutorial](https://github.com/Multitallented/Civs/wiki/Player-Tutorial)
   * [Tutorial Config](https://github.com/Multitallented/Civs/wiki/Tutorial-Config)
