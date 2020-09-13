@@ -20,4 +20,3 @@
   * [API](https://github.com/Multitallented/Civs/wiki/API)
   * [Dynmap](https://github.com/Multitallented/Civs/wiki/Dynmap)
   * [Placeholders](https://github.com/Multitallented/Civs/wiki/Placeholders)
-  * [Anti Cheat Support](https://github.com/Multitallented/Civs/wiki/Anticheat-Support)
