@@ -1,4 +1,6 @@
+
 ## List of Spell Targets
+### Nearby
 ```yaml
 nearby1: # name of the target section (can be anything)
   type: nearby # get all targets within a radius of you or the block you're looking at if non-zero range
@@ -8,6 +10,7 @@ nearby1: # name of the target section (can be anything)
   max-targets: 1 # only get the first target found. Defaults to get all targets found
   cancel-if-empty: false # does not prevent the components of the spell from being executed if there are no targets found
 ```
+### Vector
 ```yaml
 vector1:
   type: vector # draw a line in the direction you're looking. Targets any players/mobs on that line
@@ -16,6 +19,7 @@ vector1:
   allow-multiple: false # should it stop when it gets the first target, or keep going
   cancel-if-empty: true # should it not execute the components of this section if no targets found
 ```
+### Block
 ```yaml
 block1:
   type: block # targets the block you're looking at, or the block at the coordinates
