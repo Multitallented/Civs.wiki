@@ -1,4 +1,4 @@
-### List of Spell Targets
+## List of Spell Targets
 ```yaml
 nearby1: # name of the target section (can be anything)
   type: nearby # get all targets within a radius of you or the block you're looking at if non-zero range
@@ -23,8 +23,8 @@ block1:
   y: "Math.abs($teleport#y$ - $teleport^1#y$) / 2"
   z: "Math.abs($teleport#z$ - $teleport^1#z$) / 2"
 ```
-### List of Spell Components
-## Damage
+## List of Spell Components
+### Damage
 Can be used as a condition or component. If used as a condition, it will check if the target can receive that much damage
 ```yaml
 damage: # does not do knockback, but does hit them as if you punched them
@@ -34,7 +34,7 @@ damage: # does not do knockback, but does hit them as if you punched them
 
 damage: 6 # deals 6 damage to yourself
 ```
-## Mana
+### Mana
 Can be used as a condition or component. If used as a condition it will check if the target has that much mana
 ```yaml
 mana:
@@ -43,7 +43,7 @@ mana:
 
 mana: 25 # gives yourself 25 mana
 ```
-## Cooldown
+### Cooldown
 Can be used as a condition or component. If used as a condition, it will check if the target is on cooldown for that many seconds
 ```yaml
 cooldown:
@@ -55,7 +55,7 @@ cooldown: 12000 # set cooldown for 12s
 ```
 
 
-### Full Spell Config
+## Full Spell Config
 ```yaml
 icon: GOLDEN_CARROT # spell icon
 type: spell
