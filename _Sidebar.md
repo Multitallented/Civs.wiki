@@ -2,10 +2,12 @@
   * [Home](https://github.com/Multitallented/Civs/wiki)
   * [Community Server List](https://github.com/Multitallented/Civs/wiki/Community-Server-List)
   * Official Content [WIP]
-* **Regions:**
+* **Towns/Regions:**
   * [Town (Effects)](https://github.com/Multitallented/Civs/wiki/Town-Effects-(config))
   * [Region (Effects)](https://github.com/Multitallented/Civs/wiki/Region-Effects-(config))
   * [Region Configuration](https://github.com/Multitallented/Civs/wiki/Region-(Creation-Guide))
+* **Classes/Spells:**
+  * [Class Configuration](https://github.com/Multitallented/Civs/wiki/Class-Configuration)
 * **Tutorials:**
   * [Player Tutorial](https://github.com/Multitallented/Civs/wiki/Player-Tutorial)
   * [Tutorial Config](https://github.com/Multitallented/Civs/wiki/Tutorial-Config)
