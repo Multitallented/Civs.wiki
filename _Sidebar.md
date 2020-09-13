@@ -7,7 +7,8 @@
   * [Region (Effects)](https://github.com/Multitallented/Civs/wiki/Region-Effects-(config))
   * [Region Configuration](https://github.com/Multitallented/Civs/wiki/Region-(Creation-Guide))
 * **Classes/Spells:**
-  * [Class Configuration](https://github.com/Multitallented/Civs/wiki/Class-Configuration)
+  * [Class Config](https://github.com/Multitallented/Civs/wiki/Class-Configuration)
+  * [Spell Config](https://github.com/Multitallented/Civs/wiki/Spell-Configuration)
 * **Tutorials:**
   * [Player Tutorial](https://github.com/Multitallented/Civs/wiki/Player-Tutorial)
   * [Tutorial Config](https://github.com/Multitallented/Civs/wiki/Tutorial-Config)
