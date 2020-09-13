@@ -57,7 +57,7 @@ cooldown:
 
 cooldown: 12000 # set cooldown for 12s
 ```
-### MythicSpell
+### MythicSkill
 ```yaml
 mythicskill:
   name: SudoSkill # the name of the mythic mob spell
