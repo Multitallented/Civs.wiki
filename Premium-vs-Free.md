@@ -21,5 +21,6 @@ Premium will be free to the following people (thank you for helping me!):
 * LojoSho
 * omnomnom
 * Puggles
+* -1/12
 * PaintSplatters & MightyBe
 * and everyone else who helped with translations, pull requests, donations, and testing
