@@ -18,9 +18,10 @@ Please note, not all servers are up and running, this list will be cleared soon 
 ### Servers:
 | Server Name               | Owner                | Version | IP Address              | Discord Guild Link         |
 | ------------------------- |:--------------------:|:-------:|:-----------------------:|:--------------------------:|
-| **HollowSeas**            | LoJoSho              | 1.16.2  | civs.hollowseas.com     | https://discord.gg/SMyH3ew |
-| **TerriNova**             | ZombiMigz            | 1.16.2  | play.terrinova.world.   | http://discord.terrinova.world |
-| **Marblecraft**           | Valareos             | 1.16.2  | burst.btfg.space        | https://discord.gg/dxzba9w |
+| **HollowSeas**            | LoJoSho              | 1.16.3  | civs.hollowseas.com     | https://discord.gg/SMyH3ew |
+| **TerriNova**             | ZombiMigz            | 1.16.3  | play.terrinova.world.   | http://discord.terrinova.world |
+| **MultigamingDE RPG**     | MultigamingDE        | 1.16.3  | 178.203.56.46:25565     | https://discord.gg/mawSRgy |
+| **Marblecraft**           | Valareos             | 1.16.3  | burst.btfg.space        | https://discord.gg/dxzba9w |
 | **ExtremePro Survival**   | Resoluciones         | 1.14.4  | 198.50.183.66:25573     | https://discord.gg/xbE3nq9 |
 | **MothCraft**             | MothGirlMusic        | 1.14.4  | mc.mothnet.xyz          | -                          |
 | **AgoriaCraft**           | Niskey               | 1.14.4  | play.agoriacraft.com    | https://discord.gg/stJNDK  |
