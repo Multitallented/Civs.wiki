@@ -20,7 +20,7 @@ Please note, not all servers are up and running, this list will be cleared soon 
 | ------------------------- |:--------------------:|:-------:|:-----------------------:|:--------------------------:|
 | **HollowSeas**            | LoJoSho              | 1.16.3  | civs.hollowseas.com     | https://discord.gg/SMyH3ew |
 | **TerriNova**             | ZombiMigz            | 1.16.3  | play.terrinova.world.   | http://discord.terrinova.world |
-| **MultigamingDE RPG**     | MultigamingDE        | 1.16.3  | 178.203.56.46:25565     | https://discord.gg/mawSRgy |
+| **MultigamingDE RPG**     | MultigamingDE        | 1.16.3  | multigamingde.freeddns.org | https://discord.gg/mawSRgy |
 | **Marblecraft**           | Valareos             | 1.16.3  | burst.btfg.space        | https://discord.gg/dxzba9w |
 | **ExtremePro Survival**   | Resoluciones         | 1.14.4  | 198.50.183.66:25573     | https://discord.gg/xbE3nq9 |
 | **MothCraft**             | MothGirlMusic        | 1.14.4  | mc.mothnet.xyz          | -                          |
