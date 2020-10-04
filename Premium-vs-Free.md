@@ -15,7 +15,5 @@
 | Classes/Spells            | [X]        | [ ]        |
 
 Premium will be free to the following people (thank you for helping me!):
-* uiytt
 * Puggles
-* PaintSplatters & MightyBe
 * and everyone else who helped with translations, pull requests, donations, and testing
