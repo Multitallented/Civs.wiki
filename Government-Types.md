@@ -1,6 +1,6 @@
 Note: Gov types are configurable. While some things can't be changed about a government type, perks and transitions are completely configurable. The following assumes you're using the default configs (which most people use anyway)
 
-Government types mainly change the mechanics of town ownership, but can also change the economics of the town. Your town's gov type is visible from the town menu. Only the sole owner of a town can change the gov type by clicking on its icon from the town menu. Gov types can only be changed once per day.
+Government types mainly change the mechanics of town ownership, but can also change the economics of the town. Your town's gov type is visible from the town menu. Only the sole owner of a town can change the gov type by clicking on its icon from the town menu. Gov types can only be changed once per day. Also, you can set a minimum population before gov types can transition
 
 ### Custom Gov Types
 You can now make your own gov types! Add a new file to the gov-type folder. Name it whatever you want, but use "_" instead of " ". Follow the same format as the other gov types, but include the following:
