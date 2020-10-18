@@ -7,7 +7,6 @@
 | Skills                    | [X]        | [X]        |
 | War                       | [X]        | [X]        |
 | MMOItems                  | [X]        | [X]        |
-| v1.12 Support             | [X]        | [ ]        |
 | Nations                   | [X]        | [ ]        |
 | Mythic Mobs               | [X]        | [ ]        |
 | Pre-Built Regions (Soon)  | [X]        | [ ]        |
