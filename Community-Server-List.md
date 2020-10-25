@@ -18,6 +18,7 @@ Please note, not all servers are up and running, this list will be cleared soon 
 ### Servers:
 | Server Name               | Owner                | Version | IP Address              | Discord Guild Link         |
 | ------------------------- |:--------------------:|:-------:|:-----------------------:|:--------------------------:|
+| **Outsiders MC**          | The Outsiders Stream | 1.16.3  | mc.theoutsiders.stream  | https://discord.gg/PmjNe2v |
 | **HollowSeas**            | LoJoSho              | 1.16.3  | civs.hollowseas.com     | https://discord.gg/SMyH3ew |
 | **TerriNova**             | ZombiMigz            | 1.16.3  | play.terrinova.world.   | http://discord.terrinova.world |
 | **MultigamingDE RPG**     | MultigamingDE        | 1.16.3  | multigamingde.freeddns.org | https://discord.gg/mawSRgy |
@@ -26,5 +27,4 @@ Please note, not all servers are up and running, this list will be cleared soon 
 | **MothCraft**             | MothGirlMusic        | 1.14.4  | mc.mothnet.xyz          | -                          |
 | **AgoriaCraft**           | Niskey               | 1.14.4  | play.agoriacraft.com    | https://discord.gg/stJNDK  |
 | **PearlandMC**            | LesserPuggles        | 1.15.2  | play.pearlandmc.pro     | https://discord.gg/mS3abta |
-| **Outsiders MC**          | The Outsiders Stream | 1.15.2  | mc.theoutsiders.stream  | https://discord.gg/PmjNe2v |
 | **Demogexia**             | HyperVx2             | 1.15.2  | play.demogexia.site     | https://discord.gg/aFv7pMf |
