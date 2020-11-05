@@ -43,7 +43,7 @@ destroy: "@{#FF0000}Destroy"
 ## Line Breaks
 To insert a line break, simply type `\n` in the yml and it will create a new line. 
 ```yml
-destroy: "@{RED}Destroy\nThem!"
+destroy: "@{RED}Destroy\n@{WHITE}Them!"
 ```
 A good example of what you can do with line breaks & colors would be this:
 ```yml
