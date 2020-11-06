@@ -62,8 +62,8 @@ Here is a list of the permissions for Civs.
 ### The Team & Support:
 * Multitallented - Lead Dev. (Discord: Private)
 * Louis - Docs. (Discord: RumiExMachina#3819)
-* omn0mn0m - Support. (Discord: omn0mn0m#5544)
-* Puggles - Support. (Discord: Puggles#1325)
+* omn0mn0m - Support (Discord: omn0mn0m#5544)
+* Puggles - Support (Discord: Puggles#1325)
 * Discord Server: [G.E.A.R.S.](https://discord.gg/KDqVjdx)
 
 ***
