@@ -20,7 +20,7 @@ Civs is the re-written and remastered version of the classic plugins: HeroStrong
 * [x] 1.13.2
 
 ### Dependencies:
-* [x] [Spigot 1.13.2 >> 1.16.2](https://www.spigotmc.org/) (Hard dependency)
+* [x] [Spigot 1.13.2 >> 1.16.4](https://www.spigotmc.org/) (Hard dependency)
 * [x] [Vault](https://www.spigotmc.org/resources/vault.34315/) (Hard dependency)
 * [x] An Economy Plugin with Vault support (Hard dependency)
 * [x] [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/) (Optional)
@@ -62,6 +62,8 @@ Here is a list of the permissions for Civs.
 ### The Team & Support:
 * Multitallented - Lead Dev. (Discord: Private)
 * Louis - Docs. (Discord: RumiExMachina#3819)
+* omn0mn0m - Support. (Discord: omn0mn0m#5544)
+* Puggles - Support. (Discord: Puggles#1325)
 * Discord Server: [G.E.A.R.S.](https://discord.gg/KDqVjdx)
 
 ***
