@@ -47,5 +47,6 @@ destroy: "@{RED}Destroy\n@{WHITE}Them!"
 ```
 A good example of what you can do with line breaks & colors would be this:
 ```yml
-@{WHITE}Used dig andesite out of the ground\n@{GREEN}Size: 9x9x9\n@{WHITE}Production:\n @{WHITE}1 Stone Shovel -> 8 Andesite\n@{GREEN}Cooldown: 5 Minutes
+andesitemine-name: "@{#FF0000}Andesite Mine"
+andesitemine-desc: "@{WHITE}Used dig andesite out of the ground\n@{GREEN}Size: 9x9x9\n@{WHITE}Production:\n @{WHITE}1 Stone Shovel -> 8 Andesite\n@{GREEN}Cooldown: 5 Minutes"
 ```
