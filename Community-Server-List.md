@@ -23,7 +23,7 @@ Please note, not all servers are up and running, this list will be cleared soon 
 | **MultigamingDE RPG**     | MultigamingDE        | 1.16.3  | multigamingde.freeddns.org | https://discord.gg/mawSRgy |
 | **Marblecraft**           | Valareos             | 1.16.3  | burst.btfg.space        | https://discord.gg/dxzba9w |
 | **ExtremePro Survival**   | Resoluciones         | 1.14.4  | 198.50.183.66:25573     | https://discord.gg/xbE3nq9 |
-| **MothCraft**             | MothGirlMusic        | 1.14.4  | mc.mothnet.xyz          | -                          |
+| **MothCraft**             | Miss_Moth            | 1.16.4  | mc.mothnet.xyz          | https://discord.mothnet.xyz |
 | **AgoriaCraft**           | Niskey               | 1.14.4  | play.agoriacraft.com    | https://discord.gg/stJNDK  |
 | **PearlandMC**            | LesserPuggles        | 1.16.4  | play.pearlandmc.pro     | https://discord.gg/mS3abta |
 | **Demogexia**             | HyperVx2             | 1.15.2  | play.demogexia.site     | https://discord.gg/aFv7pMf |
