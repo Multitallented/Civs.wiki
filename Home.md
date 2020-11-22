@@ -69,4 +69,4 @@ Here is a list of the permissions for Civs.
 ***
 
 ### Servers:
-Check the list of Civs servers here: [Civs Servers](https://github.com/Multitallented/Civs/wiki/Civs-Servers)
+Check the list of Civs servers here: [Civs Servers](https://github.com/Multitallented/Civs/wiki/Community-Server-List)
