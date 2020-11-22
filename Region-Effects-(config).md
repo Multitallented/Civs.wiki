@@ -53,4 +53,4 @@ warehouse | Allows the region to teleport items to other regions that need those
 ### List of Region Effects (Premium Only)
 Effect | Description
 ---|---
-spawn:mythic.INTERNAL_NAME | Allows the region to spawn the define MythicMob. Spawns 1 per successful upkeep loop.
+spawn:mythic.INTERNAL_NAME | Allows the region to spawn the defined MythicMob. Spawns 1 per successful upkeep loop.
