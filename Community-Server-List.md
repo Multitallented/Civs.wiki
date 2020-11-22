@@ -27,3 +27,4 @@ Please note, not all servers are up and running, this list will be cleared soon 
 | **AgoriaCraft**           | Niskey               | 1.14.4  | play.agoriacraft.com    | https://discord.gg/stJNDK  |
 | **PearlandMC**            | LesserPuggles        | 1.16.4  | play.pearlandmc.pro     | https://discord.gg/mS3abta |
 | **Demogexia**             | HyperVx2             | 1.15.2  | play.demogexia.site     | https://discord.gg/aFv7pMf |
+| **Magic Valor**           | Toffy                | 1.16.4  | magicvalor.live         | https://discord.gg/sje4gkB |
