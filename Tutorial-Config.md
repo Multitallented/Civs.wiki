@@ -1,5 +1,3 @@
-// TODO finish this
-
 Below is an example of a tutorial step from the default path:
 ```
 default:
