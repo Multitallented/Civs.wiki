@@ -8,7 +8,7 @@ default:
       region: shelter
       rewards:
         commands:
-          - '^!give DIRT 4'
+          - '^!give $name$ DIRT 4'
         permissions:
           - '^!civs.shop'
         items:
@@ -19,6 +19,7 @@ default:
 ## Rewards
 ### Commands
 Executes the command when the step is completed.
+Use $name$ placeholder for the player's name. For regions, this will be the primary owner of the region.
 Appending a `!` to the front of the command means that the command will be run from the console.
 Appending a `^` to the front of the command means the command will be run with OP permissions.
 
