@@ -49,6 +49,7 @@ potion:TYPE.time.level.chance.cooldown | Applies the potion effect to members of
 jammer:radius.destination.cooldown | Example: `jammer:100.30.40` Changes the destination of a teleport. The teleport must travel within 100 blocks of the jammer. The new destination will be a random block 30 blocks away from the jammer. The intercepted player will not be able to teleport for 40 seconds.
 spawn:PIG | Allows the region to spawn the defined entity. Spawns 1 per successful upkeep loop.
 warehouse | Allows the region to teleport items to other regions that need those items. The region will also move items from its central chest to other chests in the region.
+wonder | Restricts the region to only one per world.
 
 ### List of Region Effects (Premium Only)
 Effect | Description
