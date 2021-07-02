@@ -18,7 +18,7 @@ Please note, not all servers are up and running, this list will be cleared soon 
 ### Servers:
 | Server Name               | Owner                | Version | IP Address              | Discord Guild Link         |
 | ------------------------- |:--------------------:|:-------:|:-----------------------:|:--------------------------:|
-| **TerriNova**             | ZombiMigz            | 1.16.3  | play.terrinova.world    | http://discord.terrinova.world |
-| **PearlandMC**            | LesserPuggles        | 1.16.4  | play.pearlandmc.pro     | https://discord.gg/mS3abta |
-| **Demogexia**             | HyperVx2             | 1.15.2  | play.demogexia.site     | https://discord.gg/aFv7pMf |
-| **Magic Valor**           | Toffy                | 1.16.4  | magicvalor.live         | https://discord.gg/sje4gkB |
+| **TerriNova**             | ZombiMigz            | 1.17.x  | play.terrinova.world    | http://discord.terrinova.world |
+| **PearlandMC**            | LesserPuggles        | 1.17.x  | play.pearlandmc.pro     | https://discord.gg/mS3abta |
+| **Demogexia**             | HyperVx2             | 1.17.x  | play.demogexia.site     | https://discord.gg/aFv7pMf |
+| **Magic Valor**           | Toffy                | 1.16.5  | magicvalor.live         | https://discord.gg/sje4gkB |
