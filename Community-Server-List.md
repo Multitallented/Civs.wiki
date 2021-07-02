@@ -18,13 +18,7 @@ Please note, not all servers are up and running, this list will be cleared soon 
 ### Servers:
 | Server Name               | Owner                | Version | IP Address              | Discord Guild Link         |
 | ------------------------- |:--------------------:|:-------:|:-----------------------:|:--------------------------:|
-| **Outsiders MC**          | The Outsiders Stream | 1.16.4  | mc.theoutsiders.stream  | https://discord.gg/PmjNe2v |
-| **TerriNova**             | ZombiMigz            | 1.16.3  | play.terrinova.world.   | http://discord.terrinova.world |
-| **MultigamingDE RPG**     | MultigamingDE        | 1.16.3  | multigamingde.freeddns.org | https://discord.gg/mawSRgy |
-| **Marblecraft**           | Valareos             | 1.16.3  | burst.btfg.space        | https://discord.gg/dxzba9w |
-| **ExtremePro Survival**   | Resoluciones         | 1.14.4  | 198.50.183.66:25573     | https://discord.gg/xbE3nq9 |
-| **MothCraft**             | Miss_Moth            | 1.16.4  | mc.mothnet.xyz          | https://discord.mothnet.xyz |
-| **AgoriaCraft**           | Niskey               | 1.14.4  | play.agoriacraft.com    | https://discord.gg/stJNDK  |
+| **TerriNova**             | ZombiMigz            | 1.16.3  | play.terrinova.world    | http://discord.terrinova.world |
 | **PearlandMC**            | LesserPuggles        | 1.16.4  | play.pearlandmc.pro     | https://discord.gg/mS3abta |
 | **Demogexia**             | HyperVx2             | 1.15.2  | play.demogexia.site     | https://discord.gg/aFv7pMf |
 | **Magic Valor**           | Toffy                | 1.16.4  | magicvalor.live         | https://discord.gg/sje4gkB |
