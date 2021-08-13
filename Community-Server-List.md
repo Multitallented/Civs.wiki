@@ -18,8 +18,9 @@ Please note, not all servers are up and running, this list will be cleared soon 
 ### Servers:
 | Server Name               | Owner                | Version | IP Address               | Discord Guild Link         |
 | ------------------------- |:--------------------:|:-------:|:------------------------:|:--------------------------:|
-| **NT-RPG**                | NeumimTo             | 1.17.x  | ms37.hicoria.cloud:61895 | https://discord.gg/QnBHxyFkAQ |
-| **TerriNova**             | ZombiMigz            | 1.17.x  | play.terrinova.world     | http://discord.terrinova.world |
-| **PearlandMC**            | LesserPuggles        | 1.17.x  | play.pearlandmc.pro      | https://discord.gg/mS3abta |
-| **Demogexia**             | HyperVx2             | 1.17.x  | play.demogexia.site      | https://discord.gg/aFv7pMf |
+| **NT-RPG**                | NeumimTo             | 1.17.1  | ms37.hicoria.cloud:61895 | https://discord.gg/QnBHxyFkAQ |
+| **TerriNova**             | ZombiMigz            | 1.17.1  | play.terrinova.world     | http://discord.terrinova.world |
+| **PearlandMC**            | LesserPuggles        | 1.17.1  | play.pearlandmc.pro      | https://discord.gg/mS3abta |
+| **Demogexia**             | HyperVx2             | 1.17.1  | play.demogexia.site      | https://discord.gg/aFv7pMf |
 | **Magic Valor**           | Toffy                | 1.16.5  | magicvalor.live          | https://discord.gg/sje4gkB |
+| **Kurafuto**              | Dr.Phil              | 1.17.1  | play.kurafuto.fun        | https://discord.gg/uSm35Ejjbs |
