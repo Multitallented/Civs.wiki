@@ -12,3 +12,16 @@ Civs wars usually have the following progression:
 Most utility buildings and some defense buildings produce power. Read the description of the building for an exact amount. Towns also generate power every 24 hours.
 
 Housing buildings consume power (NPC and player housing). Don't build too many houses without building utilities or defenses to generate power for them to consume. Building too much housing without building utilities will make your town easier to destroy.
+
+***
+
+# Town Karma / Hardship:
+
+Civs Towns have a score called Karma (or Hardship), its used to balance the attacks and wars between towns. 
+
+1. If your Town has negative karma, and gets attacked, the attacker must pay a certain amount of Money (Vault) to the target town to activate their Raid Porters and deal Power Damage.
+2. Attacking a town with raid porters or dealing power damage to it, transfers karma from that town to yours.
+3. Attacking a town with positive karma, reduces the karma score of the target town but loots money from its bank.
+4. Your town karma goes up when attacking and goes down when getting attacked. 
+
+Karma is meant to be a town war regulator, punishing big towns for attacking weaker ones that have negative karma but rewarding those who attack warmonger towns that raid others frequently. 
