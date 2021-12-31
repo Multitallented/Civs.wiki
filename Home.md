@@ -52,6 +52,7 @@ Here is a list of the permissions for Civs.
 | ------------------------------- |:-------------:| ----------- |
 | **civs.admin**                  | Admin Only    | Allows full control over Civs. Bypass and Admin features. | 
 | **civs.bypasspvp**              | Admin Only    | Prevents you from showing as online in Civs player menus. Lets you bypass jammer traps, arrow traps, etc. | 
+| **civs.invis**                  | Admin Only    | Hides the player from Civs menus. Default to Ops.         |
 | **civs.join**                   | Default True  | Allows the player to join a town.                         | 
 | **civs.choose**                 | Default True  | Class Selection permission. Currently does nothing.       |
 | **civs.shop**                   | Default True  | Needed to buy Civ items in the Shop Menu.                 |
