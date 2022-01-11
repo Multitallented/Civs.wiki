@@ -9,11 +9,12 @@ In Civs, all your players have a crucial role in the progression of their towns,
 
 ***
 
-Civs is the re-written and remastered version of the classic plugins: HeroStronghold and Townships. Now, with even more features and supporting the newest versions of Spigot (1.13.2 / 1.14.4 / 1.15 / 1.16). The possibilities with the extensive configuration system of Civs are endless, make your own buildings, towns and governments using the easy to learn YAML files.
+Civs is the re-written and remastered version of the classic plugins: HeroStronghold and Townships. Now, with even more features and supporting the newest versions of Spigot (1.13.2 / 1.14.4 / 1.15 / 1.16 / 1.17). The possibilities with the extensive configuration system of Civs are endless, make your own buildings, towns and governments using the easy to learn YAML files.
 
 ***
 
 ### Supported Servers Versions:
+* [x] 1.17.X
 * [x] 1.16.X
 * [x] 1.15.2
 * [x] 1.14.4
