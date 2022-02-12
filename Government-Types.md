@@ -250,7 +250,7 @@ There are ways of forcing a town to change it's gov type too:
 * 10% daily power increase
 * 10% cooldown reduction for all utilities, defenses, and inns
 
-![Ripped US Flag](https://lh3.googleusercontent.com/proxy/37hLpC_o85Z21h1AvzBDtfxu5TSwpCkSphBqoQd8cCJlaLpnpsDELjYD-UUVVB16YfJYg0EKPEepdUpuacbJW-TvzPmV2q-vtA)
+![Ripped US Flag](https://i.pinimg.com/originals/7c/66/2d/7c662dcf6e99caff7ab1148e753469d3.gif)
 ## Idiocracy
 ### Core
 * Whoever launches the most fireworks and owns the most signs in town with their name on them becomes the town owner for the day
