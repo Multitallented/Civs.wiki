@@ -38,6 +38,10 @@ towns:    #Sets the towns that this region can be built into.
 - colony
 - outpost
 
+gov-types:  # Sets the government types under which this region can be built
+- DICTATORSHIP
+- FEUDALISM
+
 build-reqs: # Defines the building requirements, i.e. the blocks this building requires.
 - DIRT*100  # Here it needs 100 dirt blocks;
 - g:bed*3   # 3 blocks from the "bed" group (defined in the config.yml);
