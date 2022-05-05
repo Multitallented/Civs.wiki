@@ -99,7 +99,7 @@ There are ways of forcing a town to change it's gov type too:
 ### Perks
 * 25% max power increase
 
-![Democratic Socialists of America](https://upload.wikimedia.org/wikipedia/en/thumb/a/a5/Democratic_Socialists_of_America_hand_logo.svg/170px-Democratic_Socialists_of_America_hand_logo.svg.png)
+![Democratic Socialists of America](https://b.thumbs.redditmedia.com/YUo5lTaH5m_8f1kc0QEBRe3B46yl1BLodpsvN1Q99sg.png)
 ## Democratic Socialism (Cyan Stained Glass)
 ### Core
 * Once a week, the member with the highest votes (collected throughout the week) becomes the sole owner
