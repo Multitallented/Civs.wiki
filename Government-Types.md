@@ -7,6 +7,8 @@ You can now make your own gov types! Add a new file to the gov-type folder. Name
 `inherit: DICTATORSHIP`
 This means that your gov type will have the built-in mechanics of whatever gov type you inherit. You can't inherit other custom gov types.
 
+You can also set `selectable: false` to make a government type not appear in the menu as an option when choosing a gov type
+
 There are ways of forcing a town to change it's gov type too:
 * inactive: If no town owner sets foot in the town an amount of time
 * money-gap: If a single member or owner of the town has a large % of the total town member's money
