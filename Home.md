@@ -45,6 +45,7 @@ Civs is the re-written and remastered version of the classic plugins: HeroStrong
 * **/cv sell [amount]** - Sells the region you are standing in (only works on sellable regions ie: housing)
 * **/cv tax [town name] [amount]** - Sets the daily tax for the town (only available to certain government types)
 * **/cv withdraw [amount]** - Withdraws money from the town bank (only available to town owners)
+* **/cv power [town name] [amount]** - Sets a town's power (civs.admin permission required)
 
 ### Permissions:
 Here is a list of the permissions for Civs. 
