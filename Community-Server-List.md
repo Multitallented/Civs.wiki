@@ -18,6 +18,7 @@ Please note, not all servers are up and running, this list will be cleared soon 
 ### Servers:
 | Server Name               | Owner                | Version | IP Address               | Discord Guild Link         |
 | ------------------------- |:--------------------:|:-------:|:------------------------:|:--------------------------:|
+| **Realmportal**           | Paintsplatters       | 1.18.2  | realmportalmc.xyz        | https://discord.gg/eVvG4ad |
 | **NT-RPG**                | NeumimTo             | 1.17.1  | ms37.hicoria.cloud:61895 | https://discord.gg/QnBHxyFkAQ |
 | **Kurafuto**              | Dr.Phil              | 1.18.1  | play.kurafuto.fun        | https://discord.gg/uSm35Ejjbs |
 | **Earth BE-JE**           | DiamondDa            | 1.17.1  | 39.103.236.238           | -                          |
