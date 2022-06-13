@@ -25,5 +25,4 @@ Please note, not all servers are up and running, this list will be cleared soon 
 | **Earth BE-JE**           | DiamondDa            | 1.17.1  | 39.103.236.238           | -                          |
 | **TerriNova**             | ZombiMigz            | 1.17.1  | play.terrinova.world     | http://discord.terrinova.world |
 | **PearlandMC**            | LesserPuggles        | 1.17.1  | play.pearlandmc.pro      | https://discord.gg/mS3abta |
-| **Demogexia**             | HyperVx2             | 1.17.1  | play.demogexia.site      | https://discord.gg/aFv7pMf |
 | **Magic Valor**           | Toffy                | 1.16.5  | magicvalor.live          | https://discord.gg/sje4gkB |
