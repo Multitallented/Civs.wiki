@@ -19,7 +19,7 @@ Please note, not all servers are up and running, this list will be cleared soon 
 | Server Name               | Owner                | Version | IP Address               | Discord Guild Link         |
 | ------------------------- |:--------------------:|:-------:|:------------------------:|:--------------------------:|
 | **Civs**                  | Multitallented       | 1.19    | paingalore.com:25580     | https://discord.gg/e5ymk9s |
-| **Pmc (观星之觎)**         | Alglt                | 1.18    | s2.pmcs.xyz:52013        | https://discord.gg/cmNfXh2958 |
+| **Pmc (观星之觎)**         | Alglt                | 1.18.1    | s2.pmcs.xyz:52013        | https://discord.gg/cmNfXh2958 |
 | **Realmportal**           | Paintsplatters       | 1.18.2  | realmportalmc.xyz        | https://discord.gg/eVvG4ad |
 | **NT-RPG**                | NeumimTo             | 1.17.1  | ms37.hicoria.cloud:61895 | https://discord.gg/QnBHxyFkAQ |
 | **Kurafuto**              | Dr.Phil              | 1.18.1  | play.kurafuto.fun        | https://discord.gg/uSm35Ejjbs |
